@@ -7,7 +7,7 @@ I am a computer science student at HIS University, passionate about exploring th
 ## 🚀 What I'm Up To
 
 - 👨🏻‍💻 Building my portfolio
-- 🧬 Looking for an internship
+- 🧬 Doing an internship
 
 Check out my [Portfolio !](https://github.com/kilwwwwwa?tab=repositories)
 
